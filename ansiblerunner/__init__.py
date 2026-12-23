@@ -5,6 +5,7 @@ from .inventory import *
 from .runner import *
 from .exceptions import *
 
+# 以下是 vmware_guest 模組回傳結果的範例（IP 使用 RFC 5737 文件專用網段，帳號為假資料）
 d = {
     'changed': True,
     'instance': {
@@ -23,17 +24,17 @@ d = {
                      '[datastore1] maliao-web2/maliao-web2.nvram',
                      '[datastore1] maliao-web2/maliao-web2.vmsd',
                      '[datastore1] maliao-web2/maliao-web2.vmdk'],
-        'hw_esxi_host': '172.16.10.16',
+        'hw_esxi_host': '192.0.2.16',
         'hw_guest_ha_state': None,
         'hw_is_template': False,
-        'hw_folder': '/BF/vm',
+        'hw_folder': '/DC1/vm',
         'hw_version': 'vmx-11',
         'instance_uuid': '503fd48c-2b7d-3e3d-236a-c6c550fb4f3c',
         'guest_tools_status': 'guestToolsRunning',
         'guest_tools_version': '9536',
         'guest_question': None,
         'guest_consolidation_needed': False,
-        'ipv4': '172.16.10.66',
+        'ipv4': '192.0.2.66',
         'ipv6': None,
         'annotation': '',
         'customvalues': {},
@@ -46,7 +47,7 @@ d = {
             'label': 'Network adapter 1',
             'macaddress': '00:50:56:bf:3a:dd',
             'ipaddresses': [
-                '172.16.10.66',
+                '192.0.2.66',
                 'fe80::9955:4b88:f1a:70c5',
                 'fe80::7808:a051:215d:9646'
             ],
@@ -58,12 +59,12 @@ d = {
     },
     'invocation': {
         'module_args': {
-            'hostname': '172.16.10.6',
-            'username': 'administrator@baifu.com',
+            'hostname': '192.0.2.6',
+            'username': 'administrator@vsphere.local',
             'password': 'VALUE_SPECIFIED_IN_NO_LOG_PARAMETER',
             'validate_certs': False,
             'state': 'present',
-            'datacenter': 'BF',
+            'datacenter': 'DC1',
             'folder': '',
             'name': 'maliao-web2',
             'disk': [
